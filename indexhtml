@@ -1342,3 +1342,4 @@ Add `assets/audio/gayatri.mp3`, your own recording.
 Add the Telugu and Kannada font files under `assets/fonts/`, or remove those font entries from `pubspec.yaml`.
 Check the Panchang output against a printed panchang before release.
 Check the Kannada and Gayatri translations with a native reader.
+  
